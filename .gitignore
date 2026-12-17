@@ -1,0 +1,11 @@
+build/
+dist/
+.claude/
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+sistema_examenes.log
+*.log
+.pytest_cache/

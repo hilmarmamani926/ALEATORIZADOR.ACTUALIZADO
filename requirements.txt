@@ -1,0 +1,16 @@
+# Sistema de Exámenes UNAP - Dependencias
+# Python 3.10+
+
+# Automatización de Microsoft Word
+pywin32>=306
+
+# Manejo de archivos Excel
+openpyxl>=3.1.2
+
+# Para generar ejecutable (opcional)
+pyinstaller>=6.3.0
+
+# Interfaz gráfica moderna
+customtkinter>=5.2.0
+
+# Nota: tkinter viene incluido con Python estándar (requerido por customtkinter)
